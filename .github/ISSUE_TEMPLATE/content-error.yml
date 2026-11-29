@@ -1,0 +1,45 @@
+name: 报告问题
+description: 内容错误、没看懂的地方、失效链接或页面故障
+title: "[问题] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: 感谢指出问题。反馈会**公开显示**，请不要填写姓名、联系方式等个人信息。
+  - type: input
+    id: page
+    attributes:
+      label: 所在页面
+      description: 从文章底部进入时会自动填写。
+      placeholder: 例如 /concepts/bc/，或页面标题
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      options:
+        - 内容错误
+        - 没看懂
+        - 链接失效
+        - 页面显示或操作故障
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 具体说明
+      description: 引用出问题的原文或说明位置，再写哪里不对、哪里没看懂。页面故障请写操作步骤和看到的结果。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你的理解或期望（选填）
+      description: 你认为正确的说法，或者希望怎样讲。
+  - type: input
+    id: device
+    attributes:
+      label: 设备与浏览器（页面故障时填写）
+      placeholder: 例如 iPhone / Safari，Windows / Chrome

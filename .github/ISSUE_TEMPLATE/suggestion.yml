@@ -1,0 +1,21 @@
+name: 改进建议
+description: 想补充的内容、更容易学懂的讲法，或对网站的建议
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: 感谢你的建议。反馈会**公开显示**，请不要填写姓名、联系方式等个人信息。
+  - type: input
+    id: page
+    attributes:
+      label: 相关页面（选填）
+      description: 从文章底部进入时会自动填写。
+      placeholder: 例如 /paths/7-days/，或页面标题
+  - type: textarea
+    id: detail
+    attributes:
+      label: 建议内容
+      description: 你想学什么、在哪里卡住了、希望怎样改进。
+    validations:
+      required: true
